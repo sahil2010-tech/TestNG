@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+  <test thread-count="5" name="Test">
+    <classes>
+      <class name="com.srm.advanced.TestNGMainMethod"/>
+      <class name="com.srm.advanced.TestCase1"/>
+      <class name="com.srm.advanced.ChronologicalOrder"/>
+      <class name="com.srm.advanced.CreatingDependenciesBtwnMethods"/>
+      <class name="DataDrivenTestingFramework.OddEvenExcelLogic"/>
+      <class name="DataProviderAnnotation.SenderAndRecieverMethod"/>
+      <class name="com.srm.advanced.ChronilogicalExecutionOrder"/>
+      <class name="DataDrivenTestingFramework.DwsLoginWithPropertiesFile"/>
+      <class name="ExcelFileReading.ExceldataReading"/>
+      <class name="com.srm.advanced.EnabledMethod"/>
+      <class name="com.srm.advanced.QTalkTask"/>
+      <class name="com.srm.advanced.Prioritization"/>
+      <class name="com.srm.advanced.UseOfChronologicalOrder"/>
+      <class name="com.srm.advanced.HybridClass"/>
+      <class name="com.srm.advanced.OrangeHrmAssigbnment"/>
+      <class name="CrossBrowserTesting.CrossBrowserLogic"/>
+      <class name="DataDrivenTestingFramework.ReadProperties"/>
+      <class name="DataDrivenTestingFramework.CombineDPandDDT"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
